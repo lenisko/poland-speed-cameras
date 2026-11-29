@@ -2108,6 +2108,23 @@
     "type": 0
   },
   {
+    "address": "Warszawska, Wanaty",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 50.6876415,
+      "longitude": 19.1330825
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 50.6869925,
+      "longitude": 19.1326457
+    },
+    "type": 0
+  },
+  {
     "address": "Kwiatkowskiego E., Sandomierz",
     "credibility": 1,
     "description": "Fotoradar skierowany na północ, Wiarygodność: 100%",
@@ -2121,23 +2138,6 @@
       "isCity": false,
       "latitude": 50.6870701,
       "longitude": 21.7547087
-    },
-    "type": 0
-  },
-  {
-    "address": "Warszawska, Wanaty",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 50.6876415,
-      "longitude": 19.1330825
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 50.6870897,
-      "longitude": 19.1327111
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3594039,
-      "longitude": 20.6249219
+      "latitude": 51.3593751,
+      "longitude": 20.6252035
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.359348,
-      "longitude": 20.6252177
+      "latitude": 51.359263,
+      "longitude": 20.6256841
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1093538,
-      "longitude": 22.299309
+      "latitude": 52.1073749,
+      "longitude": 22.2996741
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.106704,
-      "longitude": 22.2997826
+      "latitude": 52.1068791,
+      "longitude": 22.2997488
     },
     "type": 0
   },
@@ -5827,6 +5827,23 @@
       "isCity": false,
       "latitude": 52.2354109,
       "longitude": 21.0381802
+    },
+    "type": 0
+  },
+  {
+    "address": "Most Księcia Poniatowskiego J., Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.235867,
+      "longitude": 21.0404087
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.2362167,
+      "longitude": 21.0420963
     },
     "type": 0
   },
@@ -8760,14 +8777,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7085767,
-      "longitude": 17.2602382
+      "latitude": 53.708633,
+      "longitude": 17.2601104
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7086264,
-      "longitude": 17.2600954
+      "latitude": 53.7085968,
+      "longitude": 17.2601531
     },
     "type": 0
   },
