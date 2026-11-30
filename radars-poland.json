@@ -2119,8 +2119,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6869925,
-      "longitude": 19.1326457
+      "latitude": 50.6869948,
+      "longitude": 19.1326472
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593751,
-      "longitude": 20.6252035
+      "latitude": 51.3594449,
+      "longitude": 20.6248863
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.359263,
-      "longitude": 20.6256841
+      "latitude": 51.3592459,
+      "longitude": 20.6257838
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1073749,
-      "longitude": 22.2996741
+      "latitude": 52.1077207,
+      "longitude": 22.2996108
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1068791,
-      "longitude": 22.2997488
+      "latitude": 52.1068366,
+      "longitude": 22.299757
     },
     "type": 0
   },
@@ -5831,23 +5831,6 @@
     "type": 0
   },
   {
-    "address": "Most Księcia Poniatowskiego J., Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.235867,
-      "longitude": 21.0404087
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2362167,
-      "longitude": 21.0420963
-    },
-    "type": 0
-  },
-  {
     "address": "Al. Księcia Poniatowskiego J., Warszawa",
     "credibility": 1,
     "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
@@ -6471,8 +6454,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.3953878,
-      "longitude": 16.118068
+      "latitude": 52.3953928,
+      "longitude": 16.1180689
     },
     "type": 0
   },
@@ -8522,14 +8505,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.5604735,
-      "longitude": 20.9912561
+      "latitude": 53.5608263,
+      "longitude": 20.9917048
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.5605718,
-      "longitude": 20.9913708
+      "latitude": 53.560092,
+      "longitude": 20.9906884
     },
     "type": 0
   },
@@ -8777,14 +8760,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.708633,
-      "longitude": 17.2601104
+      "latitude": 53.7099059,
+      "longitude": 17.2576742
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7085968,
-      "longitude": 17.2601531
+      "latitude": 53.7082574,
+      "longitude": 17.2608129
     },
     "type": 0
   },
@@ -11936,6 +11919,23 @@
   {
     "address": "",
     "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na zachód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.045262,
+      "longitude": 20.057058
+    },
+    "iconId": "2324",
+    "position": {
+      "isCity": false,
+      "latitude": 52.0450843,
+      "longitude": 20.0560281
+    },
+    "type": 4
+  },
+  {
+    "address": "",
+    "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na południe",
     "direction": {
       "isCity": false,
@@ -12202,6 +12202,23 @@
       "isCity": false,
       "latitude": 52.1617286,
       "longitude": 20.9054041
+    },
+    "type": 4
+  },
+  {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na wschód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.166342,
+      "longitude": 20.7391871
+    },
+    "iconId": "2324",
+    "position": {
+      "isCity": false,
+      "latitude": 52.1669381,
+      "longitude": 20.7410762
     },
     "type": 4
   },
@@ -15693,6 +15710,23 @@
   {
     "address": "",
     "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na wschód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.045021,
+      "longitude": 20.0546129
+    },
+    "iconId": "2325",
+    "position": {
+      "isCity": false,
+      "latitude": 52.0452348,
+      "longitude": 20.055886
+    },
+    "type": 5
+  },
+  {
+    "address": "",
+    "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na północ",
     "direction": {
       "isCity": false,
@@ -15959,6 +15993,23 @@
       "isCity": false,
       "latitude": 52.1615798,
       "longitude": 20.9055741
+    },
+    "type": 5
+  },
+  {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na zachód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.16694,
+      "longitude": 20.7416869
+    },
+    "iconId": "2325",
+    "position": {
+      "isCity": false,
+      "latitude": 52.1668147,
+      "longitude": 20.7412941
     },
     "type": 5
   },
