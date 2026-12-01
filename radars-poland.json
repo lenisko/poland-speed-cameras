@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3594449,
-      "longitude": 20.6248863
+      "latitude": 51.3593641,
+      "longitude": 20.6253014
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3592459,
-      "longitude": 20.6257838
+      "latitude": 51.3592489,
+      "longitude": 20.6257661
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1077207,
-      "longitude": 22.2996108
+      "latitude": 52.1072333,
+      "longitude": 22.2996792
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1068366,
-      "longitude": 22.299757
+      "latitude": 52.1067771,
+      "longitude": 22.2997685
     },
     "type": 0
   },
@@ -11922,14 +11922,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
     "direction": {
       "isCity": false,
-      "latitude": 52.045262,
-      "longitude": 20.057058
+      "latitude": 52.046757,
+      "longitude": 20.067858
     },
     "iconId": "2324",
     "position": {
       "isCity": false,
-      "latitude": 52.0450843,
-      "longitude": 20.0560281
+      "latitude": 52.0466182,
+      "longitude": 20.0667478
     },
     "type": 4
   },
@@ -15713,14 +15713,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
     "direction": {
       "isCity": false,
-      "latitude": 52.045021,
-      "longitude": 20.0546129
+      "latitude": 52.0462119,
+      "longitude": 20.0621909
     },
     "iconId": "2325",
     "position": {
       "isCity": false,
-      "latitude": 52.0452348,
-      "longitude": 20.055886
+      "latitude": 52.0467522,
+      "longitude": 20.0664403
     },
     "type": 5
   },
