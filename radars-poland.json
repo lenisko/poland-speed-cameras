@@ -2108,23 +2108,6 @@
     "type": 0
   },
   {
-    "address": "Warszawska, Wanaty",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 50.6876415,
-      "longitude": 19.1330825
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 50.6869948,
-      "longitude": 19.1326472
-    },
-    "type": 0
-  },
-  {
     "address": "Kwiatkowskiego E., Sandomierz",
     "credibility": 1,
     "description": "Fotoradar skierowany na północ, Wiarygodność: 100%",
@@ -2138,6 +2121,23 @@
       "isCity": false,
       "latitude": 50.6870701,
       "longitude": 21.7547087
+    },
+    "type": 0
+  },
+  {
+    "address": "Warszawska, Wanaty",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 50.6876415,
+      "longitude": 19.1330825
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 50.6870875,
+      "longitude": 19.1327097
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593641,
-      "longitude": 20.6253014
+      "latitude": 51.3593302,
+      "longitude": 20.6254042
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3592489,
-      "longitude": 20.6257661
+      "latitude": 51.3592923,
+      "longitude": 20.6255234
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1072333,
-      "longitude": 22.2996792
+      "latitude": 52.1071176,
+      "longitude": 22.2997017
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1067771,
-      "longitude": 22.2997685
+      "latitude": 52.1067544,
+      "longitude": 22.2997729
     },
     "type": 0
   },
@@ -8505,14 +8505,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.5608263,
-      "longitude": 20.9917048
+      "latitude": 53.560624,
+      "longitude": 20.9912996
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.560092,
-      "longitude": 20.9906884
+      "latitude": 53.5607823,
+      "longitude": 20.9916363
     },
     "type": 0
   },
@@ -8760,14 +8760,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7099059,
-      "longitude": 17.2576742
+      "latitude": 53.7084598,
+      "longitude": 17.2604503
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7082574,
-      "longitude": 17.2608129
+      "latitude": 53.7085576,
+      "longitude": 17.2602292
     },
     "type": 0
   },
