@@ -2136,8 +2136,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6870875,
-      "longitude": 19.1327097
+      "latitude": 50.6870882,
+      "longitude": 19.1327102
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593302,
-      "longitude": 20.6254042
+      "latitude": 51.3593282,
+      "longitude": 20.6254333
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3592923,
-      "longitude": 20.6255234
+      "latitude": 51.35929,
+      "longitude": 20.6255362
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1071176,
-      "longitude": 22.2997017
+      "latitude": 52.1091868,
+      "longitude": 22.2993343
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1067544,
-      "longitude": 22.2997729
+      "latitude": 52.1065375,
+      "longitude": 22.2998148
     },
     "type": 0
   },
@@ -5933,23 +5933,6 @@
     "type": 0
   },
   {
-    "address": "Wybrzeże Kościuszkowskie, Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar dwukierunkowy",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.245205,
-      "longitude": 21.0234431
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2451814,
-      "longitude": 21.0234861
-    },
-    "type": 0
-  },
-  {
     "address": "Armii Krajowej, Warszawa",
     "credibility": 1,
     "description": "Fotoradar dwukierunkowy",
@@ -6454,8 +6437,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.3953928,
-      "longitude": 16.1180689
+      "latitude": 52.3953878,
+      "longitude": 16.118068
     },
     "type": 0
   },
@@ -8505,14 +8488,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.560624,
-      "longitude": 20.9912996
+      "latitude": 53.5608745,
+      "longitude": 20.9916711
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.5607823,
-      "longitude": 20.9916363
+      "latitude": 53.560564,
+      "longitude": 20.9913603
     },
     "type": 0
   },
@@ -8760,14 +8743,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7084598,
-      "longitude": 17.2604503
+      "latitude": 53.70857,
+      "longitude": 17.2602296
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7085576,
-      "longitude": 17.2602292
+      "latitude": 53.7085546,
+      "longitude": 17.260235
     },
     "type": 0
   },
@@ -11135,6 +11118,23 @@
     "type": 4
   },
   {
+    "address": "Al. Jana III Sobieskiego, Wrocław",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na wschód",
+    "direction": {
+      "isCity": false,
+      "latitude": 51.153632,
+      "longitude": 17.128606
+    },
+    "iconId": "2324",
+    "position": {
+      "isCity": false,
+      "latitude": 51.1538361,
+      "longitude": 17.1293821
+    },
+    "type": 4
+  },
+  {
     "address": "Wrocław",
     "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
@@ -11922,14 +11922,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
     "direction": {
       "isCity": false,
-      "latitude": 52.046757,
-      "longitude": 20.067858
+      "latitude": 52.047452,
+      "longitude": 20.073955
     },
     "iconId": "2324",
     "position": {
       "isCity": false,
-      "latitude": 52.0466182,
-      "longitude": 20.0667478
+      "latitude": 52.046982,
+      "longitude": 20.0698322
     },
     "type": 4
   },
@@ -12211,14 +12211,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
     "direction": {
       "isCity": false,
-      "latitude": 52.166342,
-      "longitude": 20.7391871
+      "latitude": 52.169653,
+      "longitude": 20.7489201
     },
     "iconId": "2324",
     "position": {
       "isCity": false,
-      "latitude": 52.1669381,
-      "longitude": 20.7410762
+      "latitude": 52.1702644,
+      "longitude": 20.7505243
     },
     "type": 4
   },
@@ -14909,6 +14909,23 @@
     "type": 5
   },
   {
+    "address": "Bolesława Krzywoustego, Wrocław",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na wschód",
+    "direction": {
+      "isCity": false,
+      "latitude": 51.142836,
+      "longitude": 17.09671
+    },
+    "iconId": "2325",
+    "position": {
+      "isCity": false,
+      "latitude": 51.1429549,
+      "longitude": 17.0973143
+    },
+    "type": 5
+  },
+  {
     "address": "Al. Jana III Sobieskiego, Wrocław",
     "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
@@ -15713,14 +15730,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
     "direction": {
       "isCity": false,
-      "latitude": 52.0462119,
-      "longitude": 20.0621909
+      "latitude": 52.046952,
+      "longitude": 20.068012
     },
     "iconId": "2325",
     "position": {
       "isCity": false,
-      "latitude": 52.0467522,
-      "longitude": 20.0664403
+      "latitude": 52.0471496,
+      "longitude": 20.0697393
     },
     "type": 5
   },
@@ -16002,14 +16019,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
     "direction": {
       "isCity": false,
-      "latitude": 52.16694,
-      "longitude": 20.7416869
+      "latitude": 52.170431,
+      "longitude": 20.7515081
     },
     "iconId": "2325",
     "position": {
       "isCity": false,
-      "latitude": 52.1668147,
-      "longitude": 20.7412941
+      "latitude": 52.1701067,
+      "longitude": 20.7506474
     },
     "type": 5
   },
