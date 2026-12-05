@@ -2136,8 +2136,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6870882,
-      "longitude": 19.1327102
+      "latitude": 50.6870756,
+      "longitude": 19.1327016
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593282,
-      "longitude": 20.6254333
+      "latitude": 51.3593345,
+      "longitude": 20.6254542
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.35929,
-      "longitude": 20.6255362
+      "latitude": 51.3592207,
+      "longitude": 20.6259302
     },
     "type": 0
   },
@@ -3592,14 +3592,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.369865,
-      "longitude": 17.9420109
+      "latitude": 51.371414,
+      "longitude": 17.9420001
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3698168,
-      "longitude": 17.9420369
+      "latitude": 51.3710388,
+      "longitude": 17.9419516
     },
     "type": 0
   },
@@ -8488,14 +8488,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.5608745,
-      "longitude": 20.9916711
+      "latitude": 53.5603947,
+      "longitude": 20.991093
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.560564,
-      "longitude": 20.9913603
+      "latitude": 53.5604303,
+      "longitude": 20.991181
     },
     "type": 0
   },
@@ -8743,14 +8743,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.70857,
-      "longitude": 17.2602296
+      "latitude": 53.7085219,
+      "longitude": 17.2603493
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7085546,
-      "longitude": 17.260235
+      "latitude": 53.7085702,
+      "longitude": 17.2602047
     },
     "type": 0
   },
