@@ -2108,6 +2108,23 @@
     "type": 0
   },
   {
+    "address": "Warszawska, Wanaty",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 50.6874184,
+      "longitude": 19.1329623
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 50.6870669,
+      "longitude": 19.1326958
+    },
+    "type": 0
+  },
+  {
     "address": "Kwiatkowskiego E., Sandomierz",
     "credibility": 1,
     "description": "Fotoradar skierowany na północ, Wiarygodność: 100%",
@@ -2121,23 +2138,6 @@
       "isCity": false,
       "latitude": 50.6870701,
       "longitude": 21.7547087
-    },
-    "type": 0
-  },
-  {
-    "address": "Warszawska, Wanaty",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 50.6876415,
-      "longitude": 19.1330825
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 50.6870756,
-      "longitude": 19.1327016
     },
     "type": 0
   },
@@ -3541,8 +3541,8 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593076,
-      "longitude": 20.6256354
+      "latitude": 51.3593047,
+      "longitude": 20.6256234
     },
     "iconId": "2311",
     "position": {
@@ -8488,14 +8488,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.5604015,
-      "longitude": 20.991081
+      "latitude": 53.5604652,
+      "longitude": 20.991194
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.5606268,
-      "longitude": 20.9914436
+      "latitude": 53.5604188,
+      "longitude": 20.9911625
     },
     "type": 0
   },
@@ -11798,6 +11798,23 @@
     "type": 4
   },
   {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na zachód",
+    "direction": {
+      "isCity": false,
+      "latitude": 51.8964801,
+      "longitude": 19.6758889
+    },
+    "iconId": "2324",
+    "position": {
+      "isCity": false,
+      "latitude": 51.8964498,
+      "longitude": 19.6752458
+    },
+    "type": 4
+  },
+  {
     "address": "Drwalew",
     "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
@@ -11913,6 +11930,23 @@
       "isCity": false,
       "latitude": 51.99573,
       "longitude": 20.1019385
+    },
+    "type": 4
+  },
+  {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na wschód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.040104,
+      "longitude": 20.0341029
+    },
+    "iconId": "2324",
+    "position": {
+      "isCity": false,
+      "latitude": 52.0407092,
+      "longitude": 20.0361377
     },
     "type": 4
   },
@@ -12211,14 +12245,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
     "direction": {
       "isCity": false,
-      "latitude": 52.169653,
-      "longitude": 20.7489201
+      "latitude": 52.164785,
+      "longitude": 20.7338861
     },
     "iconId": "2324",
     "position": {
       "isCity": false,
-      "latitude": 52.1702644,
-      "longitude": 20.7505243
+      "latitude": 52.1649532,
+      "longitude": 20.7344707
     },
     "type": 4
   },
@@ -15606,6 +15640,23 @@
     "type": 5
   },
   {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na wschód",
+    "direction": {
+      "isCity": false,
+      "latitude": 51.896427,
+      "longitude": 19.6711988
+    },
+    "iconId": "2325",
+    "position": {
+      "isCity": false,
+      "latitude": 51.8966367,
+      "longitude": 19.6751655
+    },
+    "type": 5
+  },
+  {
     "address": "Drwalew",
     "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
@@ -15721,6 +15772,23 @@
       "isCity": false,
       "latitude": 51.99573,
       "longitude": 20.1019385
+    },
+    "type": 5
+  },
+  {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na zachód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.040832,
+      "longitude": 20.037226
+    },
+    "iconId": "2325",
+    "position": {
+      "isCity": false,
+      "latitude": 52.0406282,
+      "longitude": 20.0365305
     },
     "type": 5
   },
@@ -16019,14 +16087,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
     "direction": {
       "isCity": false,
-      "latitude": 52.170431,
-      "longitude": 20.7515081
+      "latitude": 52.166189,
+      "longitude": 20.7393322
     },
     "iconId": "2325",
     "position": {
       "isCity": false,
-      "latitude": 52.1701067,
-      "longitude": 20.7506474
+      "latitude": 52.1647831,
+      "longitude": 20.7344944
     },
     "type": 5
   },
