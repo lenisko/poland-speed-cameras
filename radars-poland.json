@@ -11803,14 +11803,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
     "direction": {
       "isCity": false,
-      "latitude": 51.8964801,
-      "longitude": 19.6758889
+      "latitude": 51.8962629,
+      "longitude": 19.671277
     },
     "iconId": "2324",
     "position": {
       "isCity": false,
-      "latitude": 51.8964498,
-      "longitude": 19.6752458
+      "latitude": 51.8962096,
+      "longitude": 19.6706654
     },
     "type": 4
   },
@@ -15645,14 +15645,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
     "direction": {
       "isCity": false,
-      "latitude": 51.896427,
-      "longitude": 19.6711988
+      "latitude": 51.896213,
+      "longitude": 19.6687879
     },
     "iconId": "2325",
     "position": {
       "isCity": false,
-      "latitude": 51.8966367,
-      "longitude": 19.6751655
+      "latitude": 51.8963643,
+      "longitude": 19.6704914
     },
     "type": 5
   },
