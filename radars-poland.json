@@ -2119,8 +2119,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6870669,
-      "longitude": 19.1326958
+      "latitude": 50.6870639,
+      "longitude": 19.1326938
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593047,
-      "longitude": 20.6256234
+      "latitude": 51.3593253,
+      "longitude": 20.6254495
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3591916,
-      "longitude": 20.6260996
+      "latitude": 51.359249,
+      "longitude": 20.6257658
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1091868,
-      "longitude": 22.2993343
+      "latitude": 52.1090716,
+      "longitude": 22.2993604
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1065375,
-      "longitude": 22.2998148
+      "latitude": 52.106422,
+      "longitude": 22.2998372
     },
     "type": 0
   },
@@ -5678,57 +5678,6 @@
     "type": 0
   },
   {
-    "address": "Al. Jerozolimskie, Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.2329439,
-      "longitude": 21.026777
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2328353,
-      "longitude": 21.0262693
-    },
-    "type": 0
-  },
-  {
-    "address": "Al. Jerozolimskie, Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.233524,
-      "longitude": 21.028999
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2338743,
-      "longitude": 21.0307082
-    },
-    "type": 0
-  },
-  {
-    "address": "Al. Jerozolimskie, Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.234672,
-      "longitude": 21.0352208
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2345151,
-      "longitude": 21.0344675
-    },
-    "type": 0
-  },
-  {
     "address": "Gen. Fieldorfa E., Warszawa",
     "credibility": 1,
     "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
@@ -5793,57 +5742,6 @@
       "isCity": false,
       "latitude": 52.2349474,
       "longitude": 21.0975462
-    },
-    "type": 0
-  },
-  {
-    "address": "Most Księcia Poniatowskiego J., Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.235493,
-      "longitude": 21.0391859
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2352932,
-      "longitude": 21.0382235
-    },
-    "type": 0
-  },
-  {
-    "address": "Most Księcia Poniatowskiego J., Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.235351,
-      "longitude": 21.037887
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2354109,
-      "longitude": 21.0381802
-    },
-    "type": 0
-  },
-  {
-    "address": "Al. Księcia Poniatowskiego J., Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.236748,
-      "longitude": 21.044687
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2368041,
-      "longitude": 21.0449362
     },
     "type": 0
   },
@@ -8488,14 +8386,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.5604652,
-      "longitude": 20.991194
+      "latitude": 53.5604613,
+      "longitude": 20.9912507
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.5604188,
-      "longitude": 20.9911625
+      "latitude": 53.560402,
+      "longitude": 20.9911355
     },
     "type": 0
   },
@@ -8743,14 +8641,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7085228,
-      "longitude": 17.2603418
+      "latitude": 53.7086903,
+      "longitude": 17.2600036
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7085875,
-      "longitude": 17.260171
+      "latitude": 53.7085367,
+      "longitude": 17.2602699
     },
     "type": 0
   },
