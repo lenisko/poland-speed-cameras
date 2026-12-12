@@ -2108,23 +2108,6 @@
     "type": 0
   },
   {
-    "address": "Warszawska, Wanaty",
-    "credibility": 1,
-    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 50.6874184,
-      "longitude": 19.1329623
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 50.6870639,
-      "longitude": 19.1326938
-    },
-    "type": 0
-  },
-  {
     "address": "Kwiatkowskiego E., Sandomierz",
     "credibility": 1,
     "description": "Fotoradar skierowany na północ, Wiarygodność: 100%",
@@ -2138,6 +2121,23 @@
       "isCity": false,
       "latitude": 50.6870701,
       "longitude": 21.7547087
+    },
+    "type": 0
+  },
+  {
+    "address": "Warszawska, Wanaty",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 50.6874184,
+      "longitude": 19.1329623
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 50.6871027,
+      "longitude": 19.1327199
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1090716,
-      "longitude": 22.2993604
+      "latitude": 52.1089957,
+      "longitude": 22.2993781
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.106422,
-      "longitude": 22.2998372
+      "latitude": 52.1063459,
+      "longitude": 22.2998519
     },
     "type": 0
   },
@@ -8392,8 +8392,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.560402,
-      "longitude": 20.9911355
+      "latitude": 53.5604288,
+      "longitude": 20.9911786
     },
     "type": 0
   },
@@ -8641,8 +8641,8 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7086903,
-      "longitude": 17.2600036
+      "latitude": 53.7086373,
+      "longitude": 17.2601281
     },
     "iconId": "2311",
     "position": {
