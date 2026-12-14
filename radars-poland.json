@@ -2119,8 +2119,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.687063,
-      "longitude": 19.1326932
+      "latitude": 50.6869701,
+      "longitude": 19.1326306
     },
     "type": 0
   },
@@ -3541,8 +3541,8 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3592547,
-      "longitude": 20.6256997
+      "latitude": 51.3592536,
+      "longitude": 20.6256569
     },
     "iconId": "2311",
     "position": {
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.107332,
-      "longitude": 22.299683
+      "latitude": 52.1069767,
+      "longitude": 22.2997565
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1066823,
-      "longitude": 22.2997868
+      "latitude": 52.1066439,
+      "longitude": 22.2997943
     },
     "type": 0
   },
@@ -8386,14 +8386,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.5604613,
-      "longitude": 20.9912507
+      "latitude": 53.5605404,
+      "longitude": 20.991293
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.5604288,
-      "longitude": 20.9911786
+      "latitude": 53.5607579,
+      "longitude": 20.9916073
     },
     "type": 0
   },
@@ -8641,14 +8641,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7086373,
-      "longitude": 17.2601281
+      "latitude": 53.7085257,
+      "longitude": 17.2603679
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7085367,
-      "longitude": 17.2602699
+      "latitude": 53.7085071,
+      "longitude": 17.2603275
     },
     "type": 0
   },
@@ -11701,14 +11701,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
     "direction": {
       "isCity": false,
-      "latitude": 51.8962629,
-      "longitude": 19.671277
+      "latitude": 51.896049,
+      "longitude": 19.6688221
     },
     "iconId": "2324",
     "position": {
       "isCity": false,
-      "latitude": 51.8962096,
-      "longitude": 19.6706654
+      "latitude": 51.8959834,
+      "longitude": 19.6682975
     },
     "type": 4
   },
