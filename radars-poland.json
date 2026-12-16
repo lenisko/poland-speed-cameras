@@ -2119,8 +2119,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6869466,
-      "longitude": 19.1326148
+      "latitude": 50.6869852,
+      "longitude": 19.1326408
     },
     "type": 0
   },
@@ -5037,8 +5037,8 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1069849,
-      "longitude": 22.2997555
+      "latitude": 52.1069741,
+      "longitude": 22.2997561
     },
     "iconId": "2311",
     "position": {
@@ -8386,8 +8386,8 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.5607247,
-      "longitude": 20.9915324
+      "latitude": 53.5606224,
+      "longitude": 20.991461
     },
     "iconId": "2311",
     "position": {
@@ -8641,14 +8641,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7086319,
-      "longitude": 17.2601648
+      "latitude": 53.7085257,
+      "longitude": 17.2603679
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7085131,
-      "longitude": 17.2603158
+      "latitude": 53.7085492,
+      "longitude": 17.2602456
     },
     "type": 0
   },
@@ -17442,23 +17442,6 @@
     "type": 7
   },
   {
-    "address": "Rondo Solidarności, Nowy Sącz",
-    "credibility": 1,
-    "description": "Wiarygodność: 100%",
-    "direction": {
-      "isCity": false,
-      "latitude": 49.617339,
-      "longitude": 20.7143932
-    },
-    "iconId": "2331",
-    "position": {
-      "isCity": false,
-      "latitude": 49.617339,
-      "longitude": 20.7143932
-    },
-    "type": 7
-  },
-  {
     "address": "Piłsudskiego J., Nowy Sącz",
     "credibility": 1,
     "description": "Wiarygodność: 100%",
@@ -17472,6 +17455,23 @@
       "isCity": false,
       "latitude": 49.6173636,
       "longitude": 20.7157705
+    },
+    "type": 7
+  },
+  {
+    "address": "Kilińskiego, Nowy Sącz",
+    "credibility": 1,
+    "description": "Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 49.617339,
+      "longitude": 20.7143932
+    },
+    "iconId": "2331",
+    "position": {
+      "isCity": false,
+      "latitude": 49.6175745,
+      "longitude": 20.7140717
     },
     "type": 7
   },
