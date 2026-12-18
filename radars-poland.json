@@ -2119,8 +2119,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6869852,
-      "longitude": 19.1326408
+      "latitude": 50.6870042,
+      "longitude": 19.1326535
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1069741,
-      "longitude": 22.2997561
+      "latitude": 52.1045159,
+      "longitude": 22.3002019
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1066521,
-      "longitude": 22.2997927
+      "latitude": 52.1071632,
+      "longitude": 22.2996939
     },
     "type": 0
   },
@@ -8381,23 +8381,6 @@
     "type": 0
   },
   {
-    "address": "Curie-Skłodowskiej M., Szczytno",
-    "credibility": 1,
-    "description": "Fotoradar dwukierunkowy",
-    "direction": {
-      "isCity": false,
-      "latitude": 53.5606224,
-      "longitude": 20.991461
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 53.5605471,
-      "longitude": 20.991338
-    },
-    "type": 0
-  },
-  {
     "address": "Białostocka, Suchowola",
     "credibility": 1,
     "description": "Fotoradar dwukierunkowy",
@@ -8641,8 +8624,8 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7085257,
-      "longitude": 17.2603679
+      "latitude": 53.7085738,
+      "longitude": 17.2602482
     },
     "iconId": "2311",
     "position": {
