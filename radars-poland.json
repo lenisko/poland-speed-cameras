@@ -2119,8 +2119,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6869609,
-      "longitude": 19.1326244
+      "latitude": 50.6869479,
+      "longitude": 19.1326157
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3591925,
-      "longitude": 20.625988
+      "latitude": 51.3593115,
+      "longitude": 20.6253522
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3592834,
-      "longitude": 20.625572
+      "latitude": 51.3594077,
+      "longitude": 20.6249222
     },
     "type": 0
   },
@@ -5037,14 +5037,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1041982,
-      "longitude": 22.3002866
+      "latitude": 52.1044792,
+      "longitude": 22.3002075
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1068438,
-      "longitude": 22.2997556
+      "latitude": 52.1071266,
+      "longitude": 22.2997009
     },
     "type": 0
   },
@@ -5266,6 +5266,23 @@
       "isCity": false,
       "latitude": 52.1742366,
       "longitude": 18.419813
+    },
+    "type": 0
+  },
+  {
+    "address": "Al. Wilanowska, Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.1759559,
+      "longitude": 21.0406229
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.1763547,
+      "longitude": 21.0389959
     },
     "type": 0
   },
@@ -5929,6 +5946,40 @@
       "isCity": false,
       "latitude": 52.2598588,
       "longitude": 21.0067142
+    },
+    "type": 0
+  },
+  {
+    "address": "Al. Solidarności, Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.2595962,
+      "longitude": 21.0458379
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.260414,
+      "longitude": 21.0476774
+    },
+    "type": 0
+  },
+  {
+    "address": "Most Gdański, Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar dwukierunkowy",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.2611295,
+      "longitude": 21.0107733
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.2612756,
+      "longitude": 21.0112871
     },
     "type": 0
   },
