@@ -2119,8 +2119,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6869479,
-      "longitude": 19.1326157
+      "latitude": 50.6869329,
+      "longitude": 19.1326056
     },
     "type": 0
   },
@@ -3541,14 +3541,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593115,
-      "longitude": 20.6253522
+      "latitude": 51.3593225,
+      "longitude": 20.6253423
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3594077,
-      "longitude": 20.6249222
+      "latitude": 51.3594183,
+      "longitude": 20.6248698
     },
     "type": 0
   },
@@ -5275,14 +5275,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.1759559,
-      "longitude": 21.0406229
+      "latitude": 52.1759643,
+      "longitude": 21.0406647
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1763547,
-      "longitude": 21.0389959
+      "latitude": 52.1763541,
+      "longitude": 21.0389986
     },
     "type": 0
   },
@@ -5627,6 +5627,23 @@
     "type": 0
   },
   {
+    "address": "Al. Armii Ludowej, Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.2227077,
+      "longitude": 21.0385163
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.2225213,
+      "longitude": 21.0380313
+    },
+    "type": 0
+  },
+  {
     "address": "Trakt Brzeski, Warszawa",
     "credibility": 1,
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
@@ -5955,31 +5972,14 @@
     "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2595962,
-      "longitude": 21.0458379
+      "latitude": 52.2596134,
+      "longitude": 21.0459694
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.260414,
-      "longitude": 21.0476774
-    },
-    "type": 0
-  },
-  {
-    "address": "Most Gdański, Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar dwukierunkowy",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.2611295,
-      "longitude": 21.0107733
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2612756,
-      "longitude": 21.0112871
+      "latitude": 52.2604913,
+      "longitude": 21.0478528
     },
     "type": 0
   },
@@ -8675,14 +8675,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7099361,
-      "longitude": 17.2576281
+      "latitude": 53.7083934,
+      "longitude": 17.2605599
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7082839,
-      "longitude": 17.2607613
+      "latitude": 53.7085513,
+      "longitude": 17.2602415
     },
     "type": 0
   },
