@@ -884,23 +884,6 @@
     "type": 0
   },
   {
-    "address": "Łańcucka, Przeworsk",
-    "credibility": 1,
-    "description": "Fotoradar dwukierunkowy",
-    "direction": {
-      "isCity": false,
-      "latitude": 50.060961,
-      "longitude": 22.4750092
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 50.0608764,
-      "longitude": 22.4762244
-    },
-    "type": 0
-  },
-  {
     "address": "Rzeszowska, Sędziszów Małopolski",
     "credibility": 1,
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
@@ -2119,8 +2102,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6869329,
-      "longitude": 19.1326056
+      "latitude": 50.6869169,
+      "longitude": 19.1325948
     },
     "type": 0
   },
@@ -3541,14 +3524,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593225,
-      "longitude": 20.6253423
+      "latitude": 51.3593164,
+      "longitude": 20.6253595
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3594183,
-      "longitude": 20.6248698
+      "latitude": 51.3594146,
+      "longitude": 20.6248883
     },
     "type": 0
   },
@@ -5275,14 +5258,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.1759643,
-      "longitude": 21.0406647
+      "latitude": 52.1759148,
+      "longitude": 21.0408812
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1763541,
-      "longitude": 21.0389986
+      "latitude": 52.1763253,
+      "longitude": 21.0391181
     },
     "type": 0
   },
@@ -5632,14 +5615,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2227077,
-      "longitude": 21.0385163
+      "latitude": 52.2226008,
+      "longitude": 21.0381556
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2225213,
-      "longitude": 21.0380313
+      "latitude": 52.222452,
+      "longitude": 21.0378235
     },
     "type": 0
   },
@@ -5978,8 +5961,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2604913,
-      "longitude": 21.0478528
+      "latitude": 52.2606462,
+      "longitude": 21.0482043
     },
     "type": 0
   },
@@ -6014,6 +5997,23 @@
       "isCity": false,
       "latitude": 52.261861,
       "longitude": 16.685907
+    },
+    "type": 0
+  },
+  {
+    "address": "Most Gdański, Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar dwukierunkowy",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.2623609,
+      "longitude": 21.0150296
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.2619766,
+      "longitude": 21.0136289
     },
     "type": 0
   },
@@ -8675,8 +8675,8 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7083934,
-      "longitude": 17.2605599
+      "latitude": 53.7085103,
+      "longitude": 17.2603683
     },
     "iconId": "2311",
     "position": {
@@ -12648,6 +12648,23 @@
     "type": 4
   },
   {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na południe",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.600139,
+      "longitude": 22.1268359
+    },
+    "iconId": "2324",
+    "position": {
+      "isCity": false,
+      "latitude": 52.5992613,
+      "longitude": 22.1282052
+    },
+    "type": 4
+  },
+  {
     "address": "Wyszków",
     "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na północ",
@@ -12661,6 +12678,23 @@
       "isCity": false,
       "latitude": 52.6048598,
       "longitude": 21.4956769
+    },
+    "type": 4
+  },
+  {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na zachód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.6265687,
+      "longitude": 22.0738018
+    },
+    "iconId": "2324",
+    "position": {
+      "isCity": false,
+      "latitude": 52.6267319,
+      "longitude": 22.0733033
     },
     "type": 4
   },
@@ -16490,6 +16524,23 @@
     "type": 5
   },
   {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na północ",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.5983836,
+      "longitude": 22.1295744
+    },
+    "iconId": "2325",
+    "position": {
+      "isCity": false,
+      "latitude": 52.5992613,
+      "longitude": 22.1282052
+    },
+    "type": 5
+  },
+  {
     "address": "Wyszków",
     "credibility": 1,
     "description": "Odcinkowy pomiar prędkości skierowany na południe",
@@ -16503,6 +16554,23 @@
       "isCity": false,
       "latitude": 52.6048458,
       "longitude": 21.4958495
+    },
+    "type": 5
+  },
+  {
+    "address": "",
+    "credibility": 1,
+    "description": "Odcinkowy pomiar prędkości skierowany na wschód",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.626895,
+      "longitude": 22.0728049
+    },
+    "iconId": "2325",
+    "position": {
+      "isCity": false,
+      "latitude": 52.6267319,
+      "longitude": 22.0733033
     },
     "type": 5
   },
