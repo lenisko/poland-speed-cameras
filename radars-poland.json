@@ -2096,14 +2096,14 @@
     "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 50.687756,
-      "longitude": 19.1331845
+      "latitude": 50.6870092,
+      "longitude": 19.1326562
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.686887,
-      "longitude": 19.1325746
+      "latitude": 50.6868872,
+      "longitude": 19.1325747
     },
     "type": 0
   },
@@ -5020,14 +5020,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1044814,
-      "longitude": 22.3002072
+      "latitude": 52.1045504,
+      "longitude": 22.3001929
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1071288,
-      "longitude": 22.2997005
+      "latitude": 52.1071979,
+      "longitude": 22.2996872
     },
     "type": 0
   },
@@ -5258,14 +5258,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.1759148,
-      "longitude": 21.0408812
+      "latitude": 52.1761516,
+      "longitude": 21.0398755
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1763253,
-      "longitude": 21.0391181
+      "latitude": 52.1763304,
+      "longitude": 21.0390967
     },
     "type": 0
   },
@@ -5615,14 +5615,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2225473,
-      "longitude": 21.0379743
+      "latitude": 52.2224992,
+      "longitude": 21.0380264
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2223956,
-      "longitude": 21.0376446
+      "latitude": 52.2223283,
+      "longitude": 21.0374276
     },
     "type": 0
   },
@@ -5955,14 +5955,14 @@
     "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2598676,
-      "longitude": 21.0464636
+      "latitude": 52.2598766,
+      "longitude": 21.0464891
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2606883,
-      "longitude": 21.0482997
+      "latitude": 52.2606988,
+      "longitude": 21.0483235
     },
     "type": 0
   },
@@ -5984,6 +5984,23 @@
     "type": 0
   },
   {
+    "address": "Most Gdański, Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar dwukierunkowy",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.2622112,
+      "longitude": 21.0143102
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.2617741,
+      "longitude": 21.0129513
+    },
+    "type": 0
+  },
+  {
     "address": "Wrocławska, Witobel",
     "credibility": 1,
     "description": "Fotoradar dwukierunkowy",
@@ -5997,23 +6014,6 @@
       "isCity": false,
       "latitude": 52.261861,
       "longitude": 16.685907
-    },
-    "type": 0
-  },
-  {
-    "address": "Most Gdański, Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar dwukierunkowy",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.2623278,
-      "longitude": 21.0146988
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2619657,
-      "longitude": 21.0135925
     },
     "type": 0
   },
@@ -6065,6 +6065,23 @@
       "isCity": false,
       "latitude": 52.3099325,
       "longitude": 19.4041963
+    },
+    "type": 0
+  },
+  {
+    "address": "Wóycickiego K., Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar dwukierunkowy",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.3109641,
+      "longitude": 20.9139553
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.3109533,
+      "longitude": 20.9139374
     },
     "type": 0
   },
@@ -8675,14 +8692,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7085103,
-      "longitude": 17.2603683
+      "latitude": 53.7084257,
+      "longitude": 17.2605284
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7085513,
-      "longitude": 17.2602415
+      "latitude": 53.7086254,
+      "longitude": 17.2600975
     },
     "type": 0
   },
