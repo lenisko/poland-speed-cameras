@@ -2102,8 +2102,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6868872,
-      "longitude": 19.1325747
+      "latitude": 50.6868902,
+      "longitude": 19.1325768
     },
     "type": 0
   },
@@ -5020,14 +5020,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1046539,
-      "longitude": 22.3001726
+      "latitude": 52.1046801,
+      "longitude": 22.3001668
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1073014,
-      "longitude": 22.2996671
+      "latitude": 52.1073277,
+      "longitude": 22.299662
     },
     "type": 0
   },
@@ -5264,8 +5264,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.176345,
-      "longitude": 21.0390363
+      "latitude": 52.1763583,
+      "longitude": 21.0389811
     },
     "type": 0
   },
@@ -5615,14 +5615,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2225489,
-      "longitude": 21.0381296
+      "latitude": 52.2225475,
+      "longitude": 21.0381214
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2223264,
-      "longitude": 21.0374209
+      "latitude": 52.2223242,
+      "longitude": 21.0374133
     },
     "type": 0
   },
@@ -5955,14 +5955,14 @@
     "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2598876,
-      "longitude": 21.0465155
+      "latitude": 52.2599148,
+      "longitude": 21.0465794
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2607102,
-      "longitude": 21.0483495
+      "latitude": 52.260738,
+      "longitude": 21.0484126
     },
     "type": 0
   },
@@ -5984,6 +5984,23 @@
     "type": 0
   },
   {
+    "address": "Most Gdański, Warszawa",
+    "credibility": 1,
+    "description": "Fotoradar dwukierunkowy",
+    "direction": {
+      "isCity": false,
+      "latitude": 52.2616934,
+      "longitude": 21.0125469
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 52.261722,
+      "longitude": 21.0127771
+    },
+    "type": 0
+  },
+  {
     "address": "Wrocławska, Witobel",
     "credibility": 1,
     "description": "Fotoradar dwukierunkowy",
@@ -5997,23 +6014,6 @@
       "isCity": false,
       "latitude": 52.261861,
       "longitude": 16.685907
-    },
-    "type": 0
-  },
-  {
-    "address": "Most Gdański, Warszawa",
-    "credibility": 1,
-    "description": "Fotoradar dwukierunkowy",
-    "direction": {
-      "isCity": false,
-      "latitude": 52.2622609,
-      "longitude": 21.0146708
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 52.2618708,
-      "longitude": 21.0132748
     },
     "type": 0
   },
@@ -6074,14 +6074,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.3108478,
-      "longitude": 20.9137783
+      "latitude": 52.3108738,
+      "longitude": 20.9138638
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.3109085,
-      "longitude": 20.9138683
+      "latitude": 52.3107726,
+      "longitude": 20.9136595
     },
     "type": 0
   },
