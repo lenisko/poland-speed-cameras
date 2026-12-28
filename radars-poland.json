@@ -2102,8 +2102,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6868562,
-      "longitude": 19.1325538
+      "latitude": 50.6868707,
+      "longitude": 19.1325637
     },
     "type": 0
   },
@@ -3524,14 +3524,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3593733,
-      "longitude": 20.6250163
+      "latitude": 51.3593958,
+      "longitude": 20.6250211
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3594738,
-      "longitude": 20.6245883
+      "latitude": 51.3594165,
+      "longitude": 20.624879
     },
     "type": 0
   },
@@ -5264,8 +5264,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1763536,
-      "longitude": 21.0390003
+      "latitude": 52.1763528,
+      "longitude": 21.0390039
     },
     "type": 0
   },
@@ -5615,14 +5615,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2225387,
-      "longitude": 21.0380952
+      "latitude": 52.2225369,
+      "longitude": 21.0380976
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2223165,
-      "longitude": 21.0373863
+      "latitude": 52.2223167,
+      "longitude": 21.0373871
     },
     "type": 0
   },
@@ -5955,14 +5955,14 @@
     "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2599534,
-      "longitude": 21.0466589
+      "latitude": 52.2599767,
+      "longitude": 21.0467098
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2607742,
-      "longitude": 21.0484948
+      "latitude": 52.260797,
+      "longitude": 21.0485464
     },
     "type": 0
   },
@@ -5989,14 +5989,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.2614071,
-      "longitude": 21.0114683
+      "latitude": 52.2614147,
+      "longitude": 21.0115151
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2617575,
-      "longitude": 21.0128957
+      "latitude": 52.2617702,
+      "longitude": 21.0129385
     },
     "type": 0
   },
@@ -6074,14 +6074,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.3109888,
-      "longitude": 20.9140651
+      "latitude": 52.3108561,
+      "longitude": 20.9137966
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.3107726,
-      "longitude": 20.9136595
+      "latitude": 52.3108642,
+      "longitude": 20.9138018
     },
     "type": 0
   },
@@ -6403,8 +6403,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.3953928,
-      "longitude": 16.1180689
+      "latitude": 52.3953878,
+      "longitude": 16.118068
     },
     "type": 0
   },
@@ -8692,14 +8692,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7085037,
-      "longitude": 17.2603809
+      "latitude": 53.7086153,
+      "longitude": 17.2601452
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7086449,
-      "longitude": 17.2600596
+      "latitude": 53.7086464,
+      "longitude": 17.2600566
     },
     "type": 0
   },
@@ -12704,14 +12704,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na zachód",
     "direction": {
       "isCity": false,
-      "latitude": 52.6265687,
-      "longitude": 22.0738018
+      "latitude": 52.6213795,
+      "longitude": 22.0898722
     },
     "iconId": "2324",
     "position": {
       "isCity": false,
-      "latitude": 52.6267319,
-      "longitude": 22.0733033
+      "latitude": 52.6214442,
+      "longitude": 22.0896821
     },
     "type": 4
   },
@@ -16580,14 +16580,14 @@
     "description": "Odcinkowy pomiar prędkości skierowany na wschód",
     "direction": {
       "isCity": false,
-      "latitude": 52.626895,
-      "longitude": 22.0728049
+      "latitude": 52.621509,
+      "longitude": 22.089492
     },
     "iconId": "2325",
     "position": {
       "isCity": false,
-      "latitude": 52.6267319,
-      "longitude": 22.0733033
+      "latitude": 52.6214442,
+      "longitude": 22.0896821
     },
     "type": 5
   },
