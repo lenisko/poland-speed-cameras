@@ -2102,8 +2102,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6868069,
-      "longitude": 19.1325207
+      "latitude": 50.6868181,
+      "longitude": 19.1325282
     },
     "type": 0
   },
@@ -3524,14 +3524,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3594264,
-      "longitude": 20.6249175
+      "latitude": 51.3596213,
+      "longitude": 20.6239398
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3594273,
-      "longitude": 20.6248256
+      "latitude": 51.3594486,
+      "longitude": 20.6247181
     },
     "type": 0
   },
@@ -5020,14 +5020,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1047136,
-      "longitude": 22.3001604
+      "latitude": 52.1048484,
+      "longitude": 22.3001318
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1073611,
-      "longitude": 22.2996555
+      "latitude": 52.1074961,
+      "longitude": 22.2996295
     },
     "type": 0
   },
@@ -5258,14 +5258,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.1760197,
-      "longitude": 21.04039
+      "latitude": 52.176067,
+      "longitude": 21.0401899
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1763699,
-      "longitude": 21.0389328
+      "latitude": 52.1763541,
+      "longitude": 21.0389983
     },
     "type": 0
   },
@@ -5374,17 +5374,17 @@
   {
     "address": "Al. Niepodległości, Warszawa",
     "credibility": 1,
-    "description": "Fotoradar skierowany na południe, Wiarygodność: 100%",
+    "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1899929,
-      "longitude": 21.0165979
+      "latitude": 52.18965,
+      "longitude": 21.016813
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1896455,
-      "longitude": 21.0168158
+      "latitude": 52.1896376,
+      "longitude": 21.0168208
     },
     "type": 0
   },
@@ -5632,14 +5632,14 @@
     "description": "Fotoradar skierowany na zachód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2225278,
-      "longitude": 21.0380631
+      "latitude": 52.222339,
+      "longitude": 21.0374651
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.222307,
-      "longitude": 21.0373531
+      "latitude": 52.2223043,
+      "longitude": 21.0373436
     },
     "type": 0
   },
@@ -5972,14 +5972,14 @@
     "description": "Fotoradar skierowany na wschód, Wiarygodność: 100%",
     "direction": {
       "isCity": false,
-      "latitude": 52.2607023,
-      "longitude": 21.0483251
+      "latitude": 52.260212,
+      "longitude": 21.0472189
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2608869,
-      "longitude": 21.0487505
+      "latitude": 52.2608719,
+      "longitude": 21.0487164
     },
     "type": 0
   },
@@ -6006,14 +6006,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.2622557,
-      "longitude": 21.0142918
+      "latitude": 52.262054,
+      "longitude": 21.0138879
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.2617692,
-      "longitude": 21.012935
+      "latitude": 52.2618208,
+      "longitude": 21.0131075
     },
     "type": 0
   },
@@ -6091,14 +6091,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.3108376,
-      "longitude": 20.9137927
+      "latitude": 52.3111899,
+      "longitude": 20.9143141
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.3108616,
-      "longitude": 20.9137978
+      "latitude": 52.3111114,
+      "longitude": 20.914189
     },
     "type": 0
   },
@@ -6420,8 +6420,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.3953878,
-      "longitude": 16.118068
+      "latitude": 52.3953928,
+      "longitude": 16.1180689
     },
     "type": 0
   },
@@ -9146,6 +9146,23 @@
     "type": 0
   },
   {
+    "address": "Linowiec",
+    "credibility": 1,
+    "description": "Fotoradar dwukierunkowy",
+    "direction": {
+      "isCity": false,
+      "latitude": 54.0228,
+      "longitude": 18.4948538
+    },
+    "iconId": "2311",
+    "position": {
+      "isCity": false,
+      "latitude": 54.021378,
+      "longitude": 18.4962972
+    },
+    "type": 0
+  },
+  {
     "address": "Redlino",
     "credibility": 1,
     "description": "Fotoradar dwukierunkowy",
@@ -9176,23 +9193,6 @@
       "isCity": false,
       "latitude": 54.0426649,
       "longitude": 18.7007271
-    },
-    "type": 0
-  },
-  {
-    "address": "Cisy",
-    "credibility": 1,
-    "description": "Fotoradar dwukierunkowy",
-    "direction": {
-      "isCity": false,
-      "latitude": 54.044072,
-      "longitude": 18.9826211
-    },
-    "iconId": "2311",
-    "position": {
-      "isCity": false,
-      "latitude": 54.0437451,
-      "longitude": 18.9842019
     },
     "type": 0
   },
