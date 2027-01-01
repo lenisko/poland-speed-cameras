@@ -2102,8 +2102,8 @@
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 50.6867613,
-      "longitude": 19.1324904
+      "latitude": 50.6868207,
+      "longitude": 19.13253
     },
     "type": 0
   },
@@ -3524,14 +3524,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 51.3596213,
-      "longitude": 20.6239398
+      "latitude": 51.3595951,
+      "longitude": 20.62406
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 51.3594486,
-      "longitude": 20.6247181
+      "latitude": 51.3594245,
+      "longitude": 20.624839
     },
     "type": 0
   },
@@ -5020,14 +5020,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 52.1061341,
-      "longitude": 22.2999069
+      "latitude": 52.1062617,
+      "longitude": 22.2998856
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 52.1071609,
-      "longitude": 22.2996943
+      "latitude": 52.1070834,
+      "longitude": 22.2997093
     },
     "type": 0
   },
@@ -8709,14 +8709,14 @@
     "description": "Fotoradar dwukierunkowy",
     "direction": {
       "isCity": false,
-      "latitude": 53.7086902,
-      "longitude": 17.2600031
+      "latitude": 53.7099506,
+      "longitude": 17.25759
     },
     "iconId": "2311",
     "position": {
       "isCity": false,
-      "latitude": 53.7086499,
-      "longitude": 17.2600499
+      "latitude": 53.7083013,
+      "longitude": 17.2607276
     },
     "type": 0
   },
